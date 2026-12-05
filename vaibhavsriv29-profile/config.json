@@ -1,0 +1,32 @@
+{
+  "username": "vaibhavsriv29",
+  "name": "auto",
+  "nameFallback": "Vaibhav",
+  "greeting": "Hi, I'm",
+  "description": "Developer who enjoys building useful things for the web and exploring how software works under the hood.",
+  "tagline": "Learning in public, one commit at a time.",
+  "links": {
+    "explore": "#featured-projects",
+    "github": "https://github.com/vaibhavsriv29",
+    "portfolio": "https://github.com/vaibhavsriv29?tab=repositories"
+  },
+  "interests": ["Open Source", "Web Dev", "Problem Solving"],
+  "tech": {
+    "autoDetect": true,
+    "include": [],
+    "exclude": [],
+    "max": 9
+  },
+  "projects": {
+    "mode": "pinned",
+    "manual": []
+  },
+  "exploring": [
+    { "name": "Data Structures & Algorithms", "percent": 65 },
+    { "name": "Web Development", "percent": 55 },
+    { "name": "System Design", "percent": 35 },
+    { "name": "Cloud & DevOps", "percent": 25 }
+  ],
+  "manageReadme": true,
+  "theme": {}
+}
